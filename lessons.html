@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ku" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>وانەکان | مامۆستا سەروەر ئەمین</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="top-social-fixed">
+    <a href="https://facebook.com/serwermin" target="_blank" class="top-icon"><i class="fab fa-facebook-f"></i></a>
+    <a href="https://youtube.com/@serwermin" target="_blank" class="top-icon"><i class="fab fa-youtube"></i></a>
+    <a href="https://t.me/serwermin" target="_blank" class="top-icon"><i class="fab fa-telegram-plane"></i></a>
+</div>
+<header class="lessons">
+    <h1>وانەکان</h1>
+</header>
+
+<nav>
+    <a href="index.html">سەرەتا</a>
+    <a href="lessons.html">وانەکان</a>
+    <a href="questions.html">پرسیارەکان</a>
+    <a href="doubts.html">گومانەکان</a>
+</nav>
+
+<div class="lessons-accordion">
+    <!-- وانەی ١ -->
+    <div class="lesson-item">
+        <div class="lesson-header">
+            <h3>وانەی ١ – سەرەتای ئیسلام و باوەڕ</h3>
+            <button class="play-btn" onclick="toggleAudio(this, 'https://example.com/audio/lesson1.mp3')">
+                <i class="fas fa-play"></i>
+            </button>
+        </div>
+        <audio id="audio-lesson1" src="https://example.com/audio/lesson1.mp3"></audio>
+        <div class="lesson-content">
+            <p>لێرە ناوەڕۆکی نووسراوی وانەکە دابنێ (ئەگەر بوو) یان بە تەواوی بە دەنگی بێت.</p>
+        </div>
+    </div>
+
+    <!-- وانەی ٢ -->
+    <div class="lesson-item">
+        <div class="lesson-header">
+            <h3>وانەی ٢ – نوێژ و گرنگییەکەی</h3>
+            <button class="play-btn" onclick="toggleAudio(this, 'https://example.com/audio/lesson2.mp3')">
+                <i class="fas fa-play"></i>
+            </button>
+        </div>
+        <audio id="audio-lesson2" src="https://example.com/audio/lesson2.mp3"></audio>
+        <div class="lesson-content">
+            <p>نوێژ ستوونی ئاینە، هەرکەسێک بیپارێزێت ئاینەکەی پاراستووە...</p>
+        </div>
+    </div>
+
+    <!-- وانەی ٣ -->
+    <div class="lesson-item">
+        <div class="lesson-header">
+            <h3>وانەی ٣ – زەکات و خێر و خۆشی</h3>
+            <button class="play-btn" onclick="toggleAudio(this, 'https://example.com/audio/lesson3.mp3')">
+                <i class="fas fa-play"></i>
+            </button>
+        </div>
+        <audio id="audio-lesson3" src="https://example.com/audio/lesson3.mp3"></audio>
+        <div class="lesson-content">
+            <p>زەکات پاککەرەوەی ماڵە...</p>
+        </div>
+    </div>
+
+    <!-- زیاتر زیاد بکە بە هەمان شێوە -->
+</div>
+
+<footer>© ٢٠٢٥ مامۆستا <span>سەروەر ئەمین</span></footer>
+<script src="script.js"></script>
+</body>
+</html>
